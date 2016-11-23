@@ -9,7 +9,7 @@ Once this is done, follow the [Cloud Docs](http://clouddocs.web.cern.ch/clouddoc
 Get git repo
  ```
  git clone https://github.com/diegodelemos/cap-reuse.git
- git checkout tags/v0.2.0 -b temp
+ git checkout tags/v0.3.0 -b temp
  ```
 And change Kubernetes service account token in step-broker node
 ```
